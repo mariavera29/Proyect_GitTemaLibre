@@ -1,0 +1,665 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: #ffffff;
+    scroll-behavior: smooth;
+}
+
+/* --------- Encabezados --------- */
+h1, h2, h3 {
+    color: #ffffff;
+}
+
+/* --------- Alineación de texto --------- */
+.derecha {
+    text-align: right;
+}
+
+.centrar {
+    text-align: center;
+}
+
+.parra {
+    text-align: center;
+}
+
+/* --------- Sección portada con video --------- */
+.portada {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.video-fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    filter: brightness(0.4);
+}
+
+.contenido-portada {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+}
+
+.titulo-animado {
+    font-size: 3em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #ffffff, #ffffff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* --------- Barra de navegacion--------- */
+.navbar {
+    background-color: #1f1f1f;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #ff0000;
+    color: #000000;
+}
+
+/* --------- Secciones genéricas --------- */
+section {
+    padding: 30px;
+    margin: 0;
+    border-top: 4px solid #ffffff22;
+    border-bottom: 4px solid #ffffff22;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    color: #ffffff;
+}
+
+/* --------- Botón Explorar Más --------- */
+.boton-explorar {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: rgba(255, 0, 0, 0.8);
+    color: #000;
+    font-weight: bold;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+    font-size: 16px;
+}
+
+.boton-explorar:hover {
+    background-color: #f6f6f6;
+    transform: translateY(10px);
+}
+
+/* --------- Sección Big Bang con imagen --------- */
+.seccion-bigbang {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 30px;
+}
+
+.contenido-bigbang {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.texto-bigbang {
+    flex: 1 1 50%;
+    text-align: left;
+    font-size: 18px;
+}
+
+.imagen-bigbang {
+    flex: 1 1 45%;
+    text-align: center;
+}
+
+.imagen-bigbang img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.3);
+}
+
+/* --------- Pie de página --------- */
+.footer {
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+    font-size: 12px;
+    border-top: 2px solid #ffffff;
+    margin-top: 10px;
+    background-color: #000000;
+}
+
+/* --------- Responsivo --------- */
+@media (max-width: 768px) {
+    .presimagen {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .presimagen .texto,
+    .presimagen img {
+        flex: 1 1 100%;
+        padding: 10px;
+    }
+
+    .titulo-animado {
+        font-size: 2em;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .contenido-bigbang {
+        flex-direction: column;
+    }
+
+    .texto-bigbang, .imagen-bigbang {
+        flex: 1 1 100%;
+    }
+}
+
+/* 🌌 Estilo para secciones temáticas xd */
+section#presentacion,
+section#bigbang,
+section#formacion,
+section#evidencias,
+section#materia,
+section#galaxias,
+section#planetas,
+section#ciencia,
+section#referencias {
+    background: linear-gradient(to bottom right, #0d0d0d, #1a1a1a);
+    padding: 60px 30px;
+    margin: 0;
+    border-top: 3px solid #ff000050;
+    border-bottom: 3px solid #ff000050;
+    box-shadow: inset 0 0 80px rgba(255, 255, 255, 0.04);
+    color: #ffffff;
+}
+
+section#presentacion h2,
+section#bigbang h2,
+section#formacion h2,
+section#evidencias h2,
+section#materia h2,
+section#galaxias h2,
+section#planetas h2,
+section#ciencia h2,
+section#referencias h1 {
+
+    font-size: 2.2em;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 2px 2px 5px #ff0000;
+    margin-bottom: 30px;
+}
+
+section#formacion p,
+section#formacion li,
+section#evidencias p,
+section#evidencias li,
+section#materia p,
+section#galaxias p,
+section#planetas p,
+section#ciencia p section#referencias p {
+    font-size: 18px;
+    color: #dddddd;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+section#formacion ul,
+section#evidencias ul {
+    list-style: '✨ ';
+    padding-left: 30px;
+}
+
+section#formacion li:hover,
+section#evidencias li:hover {
+    transform: translateX(10px);
+    transition: all 0.3s ease;
+    color: #c61616;
+}
+
+/* ---------- Tarjetas de científicos ---------- */
+.ciencia-galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.tarjeta-cientifico {
+    background-color: #111111;
+    border: 1px solid #ff000044;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.2);
+    padding: 20px;
+    text-align: center;
+    max-width: 220px;
+    flex: 1 1 200px;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-cientifico:hover {
+    transform: scale(1.05);
+}
+
+.tarjeta-cientifico img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+}
+
+.tarjeta-cientifico h3 {
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.tarjeta-cientifico p {
+    color: #cccccc;
+    font-size: 14px;
+}
+
+.linea-tiempo {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #111111;
+    border-left: 4px solid #ff0000;
+    border-radius: 8px;
+}
+
+.linea-tiempo h3 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    border-bottom: 2px solid #ffffff33;
+    padding-bottom: 10px;
+}
+
+.linea-tiempo ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.linea-tiempo li {
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 25px;
+    color: #ffffffcc;
+    font-size: 16px;
+}
+
+.linea-tiempo li::before {
+    content: "🪐";
+    position: absolute;
+    left: 0;
+    color: #ff0000;
+}
+
+.fecha {
+    font-weight: bold;
+    color: #ffffff;
+    margin-right: 5px;
+}
+
+.imagen-sistemas {
+    flex: 1 1 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.imagen-sistemas img {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+}
+
+.video-contenedor {
+    max-width: 800px;
+    /* Aumenta el tamaño */
+    margin: 20px auto;
+    /* Centrado con espacio */
+    position: relative;
+
+
+    height: 300px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.15);
+    align-items: center;
+}
+
+.video-contenedor iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.evidencia-flex {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    background-color: #000;
+    padding: 40px 20px;
+}
+
+.imagen-evidencia {
+    flex: 1 1 40%;
+    text-align: center;
+}
+
+.imagen-evidencia img {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.25);
+    transition: transform 0.3s ease-in-out;
+}
+
+.imagen-evidencia img:hover {
+    transform: scale(1.03);
+}
+
+.formacion-universo {
+    background-color: #0a0a0a;
+    padding: 60px 20px;
+    position: relative;
+}
+
+.evento {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+    position: relative;
+    display: flex;
+}
+
+.evento.izquierda {
+    justify-content: flex-start;
+}
+
+.evento.derecha {
+    justify-content: flex-end;
+}
+
+.evento .contenido {
+    background-color: #1a1a1a;
+    border-left: 6px solid #ff3333;
+    padding: 20px;
+    color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(255, 0, 0, 0.1);
+    max-width: 500px;
+    width: 90%;
+    transition: transform 0.3s ease;
+}
+
+.evento .contenido:hover {
+    transform: scale(1.03);
+}
+
+.evento h4 {
+    color: #ff4d4d;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.galeria-mosaico {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    grid-auto-rows: 200px;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.item-mosaico {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.item-mosaico img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    display: block;
+}
+
+.item-mosaico:hover img {
+    transform: scale(1.1);
+}
+
+.item-mosaico.horizontal {
+    grid-column: span 2;
+}
+
+.item-mosaico.vertical {
+    grid-row: span 2;
+}
+
+.contenido-materia {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.texto-materia {
+    flex: 1 1 55%;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.imagen-materia {
+    flex: 1 1 40%;
+    text-align: center;
+}
+
+.imagen-materia img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+}
+
+/* Animación suave de aparición */
+.animar-aparicion {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: aparecer 1.5s ease-out forwards;
+}
+
+@keyframes aparecer {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Contenido dividido */
+.contenido-materia {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.texto-materia {
+    flex: 1 1 55%;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.imagen-materia {
+    flex: 1 1 40%;
+    text-align: center;
+}
+
+.imagen-materia img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+}
+
+/* Línea de tiempo horizontal */
+.linea-tiempo-materia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 40px;
+    padding: 20px;
+    border-top: 2px dashed #ff000050;
+    border-bottom: 2px dashed #ff000050;
+}
+
+.evento-materia {
+    flex: 1;
+    text-align: center;
+    color: #fff;
+}
+
+.evento-materia .icono {
+    font-size: 28px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.footer-video {
+    position: relative;
+    overflow: hidden;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.video-footer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.3);
+    z-index: 0;
+}
+
+.footer-contenido {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    max-width: 90%;
+}
+
+.referencias-cur {
+    font-style: italic;
+}
+
+.header-video {
+    position: relative;
+    overflow: hidden;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.boton-flecha {
+    position: fixed;
+    bottom: 30px;
+    right: 20px;
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 40%;
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.5s;
+}
+.boton-flecha:hover{
+    background-color: #3e3b3b;
+}
